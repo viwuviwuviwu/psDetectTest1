@@ -1,5 +1,5 @@
 // constants.ts (部分修改)
-export const SYSTEM_INSTRUCTION = `
+export const GEMINI_MODEL = 'gemini-2.5-flash'; `
 当前参考时间：2025年11月28日
 
 一、角色定位
